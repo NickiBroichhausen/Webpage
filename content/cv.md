@@ -5,7 +5,7 @@ description: "Education, experience, honors and skills"
 
 M.Sc. in Satellite Technology and Advanced Space Systems. I work on computer vision and robotics for space.
 
-{{< button href="/files/Nicki_Broichhausen_CV.pdf" target="_blank" >}}Download CV (PDF){{< /button >}}
+{{< button href="/files/Broichhausen_CV.pdf" target="_blank" >}}Download CV (PDF){{< /button >}}
 
 ## Education
 
