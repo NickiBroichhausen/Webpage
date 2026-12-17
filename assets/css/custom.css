@@ -17,3 +17,20 @@ body > header .fixed {
   background-color: rgb(var(--color-neutral-700));
   border-bottom-color: rgb(var(--color-neutral-600));
 }
+
+
+main a[role="button"] {
+  background-color: #334155 !important;
+  color: #ffffff !important;
+}
+main a[role="button"]:hover {
+  background-color: #475569 !important;
+}
+
+.dark main a[role="button"] {
+  background-color: #060f1b !important;
+  color: #0f172a !important;
+}
+.dark main a[role="button"]:hover {
+  background-color: #ffffff !important;
+}
