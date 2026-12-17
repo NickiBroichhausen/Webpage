@@ -31,6 +31,8 @@ University of Würzburg, [Code on GitHub](https://github.com/NickiBroichhausen/s
 
 {{< figure src="Floatsat-controller.png" alt="Graph with control inputs" caption="Example of Satellite Position and Control Input Over Time" figureClass="fig-m">}}
 
+{{< video src="FloatsatControllerMuted2.mp4" caption="AI Controller in action. Commanded Positions: +90deg, -90deg, +180deg" muted="true" >}}
+
 For the Floatsat project, I also trained a SAC reinforcement learning attitude controller and deployed it for real-time inference on a Raspberry Pi. For this I built my own satellite simulation in [basilisk](https://github.com/AVSLab/basilisk/), which I used as a [gym](https://github.com/openai/gym) environment for training.
 
 ## Safe emergency-landing zones from aerial imagery
